@@ -1,0 +1,1 @@
+﻿soru1-1.png, soru1-2.png, soru2-1.png, soru2-2.png dosyalarini bu klasore koyun.
